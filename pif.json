@@ -1,0 +1,23 @@
+{
+  "MANUFACTURER": "Google",
+  "BRAND": "google",
+  "MODEL": "Pixel 11",
+  "DEVICE": "cubs",
+  "PRODUCT": "cubs_beta",
+  "HARDWARE": "cubs",
+  "FINGERPRINT": "google/cubs_beta/cubs:CANARY/ZP11.261120.006/17159518:user/release-keys",
+  "RELEASE": "CANARY",
+  "ID": "ZP11.261120.006",
+  "INCREMENTAL": "17159518",
+  "TYPE": "user",
+  "TAGS": "release-keys",
+  "SECURITY_PATCH": "2026-12-05",
+  "DEVICE_INITIAL_SDK_INT": "37",
+  "spoofBuild": "1",
+  "spoofProps": "1",
+  "spoofProvider": "0",
+  "spoofSignature": "0",
+  "spoofVendingBuild": "1",
+  "spoofVendingSdk": "0",
+  "DEBUG": "0"
+}
