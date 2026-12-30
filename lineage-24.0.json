@@ -1,0 +1,13 @@
+{
+  "response": [
+    {
+      "datetime": "1798636331",
+      "filename": "lineage-24.0-20261230-UNOFFICIAL-duchamp.zip",
+      "id": "729ef6b5085626f9e39bb64d30b318699850bd935ef78ca29a952d9c6595d64d",
+      "romtype": "UNOFFICIAL",
+      "size": 1912947082,
+      "url": "https://github.com/mt6897-devs/OTA/releases/download/9.0/lineage-24.0-20261230-UNOFFICIAL-duchamp.zip",
+      "version": "24.0"
+    }
+  ]
+}
